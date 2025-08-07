@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Details - Praneeth Banoth</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            background-image: url('vtors.avif');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;
+            color: #000000;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body::after {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.8);
+            z-index: -1;
+        }
+
+        .details-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .back-button {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            z-index: 1000;
+            backdrop-filter: blur(5px);
+        }
+
+        .back-button:hover {
+            background: rgba(0, 0, 0, 1);
+            transform: translateY(-2px);
+        }
+
+        .project-details {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            backdrop-filter: blur(10px);
+        }
+
+        .project-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .project-header h1 {
+            font-size: 2.5rem;
+            color: #000;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .project-header .project-category {
+            font-size: 1.2rem;
+            color: #666;
+            font-weight: 500;
+        }
+
+        .project-image-large {
+            width: 100%;
+            max-height: 400px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+
+        .project-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .info-section {
+            background: rgba(255, 255, 255, 0.7);
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid rgba(0, 0, 0, 0.1);
+        }
+
+        .info-section h3 {
+            color: #000;
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
+
+        .info-section p, .info-section ul {
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .info-section ul {
+            padding-left: 20px;
+        }
+
+        .project-description {
+            background: rgba(255, 255, 255, 0.7);
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+        }
+
+        .project-description h3 {
+            color: #000;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        .project-description p {
+            color: #333;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .tech-tag {
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .project-links {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 30px;
+        }
+
+        .project-link {
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .project-link:hover {
+            background: rgba(0, 0, 0, 1);
+            transform: translateY(-2px);
+        }
+
+        @media (max-width: 768px) {
+            .project-info {
+                grid-template-columns: 1fr;
+            }
+            
+            .project-header h1 {
+                font-size: 2rem;
+            }
+            
+            .project-links {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="Menu pages/Projects.html" class="back-button">
+        <i class="fas fa-arrow-left"></i> Back to Projects
+    </a>
+
+    <div class="details-container">
+        <div class="project-details">
+            <div class="project-header">
+                <h1 id="project-title">Project Details</h1>
+                <p class="project-category" id="project-category">Engineering Project</p>
+            </div>
+            
+            <img id="project-image" class="project-image-large" src="../Images/SCHWARTZ.png" alt="Project Image">
+            
+            <div class="project-info">
+                <div class="info-section">
+                    <h3>Project Overview</h3>
+                    <p id="project-overview">Detailed project information will be displayed here based on the selected project.</p>
+                </div>
+                
+                <div class="info-section">
+                    <h3>Key Features</h3>
+                    <ul id="project-features">
+                        <li>Advanced analysis techniques</li>
+                        <li>Innovative design solutions</li>
+                        <li>Comprehensive testing methodology</li>
+                        <li>Real-world applications</li>
+                    </ul>
+                </div>
+                
+                <div class="info-section">
+                    <h3>Technologies Used</h3>
+                    <div class="tech-stack" id="project-tech">
+                        <span class="tech-tag">FEA</span>
+                        <span class="tech-tag">CAD</span>
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">MATLAB</span>
+                    </div>
+                </div>
+                
+                <div class="info-section">
+                    <h3>Timeline</h3>
+                    <p id="project-timeline">Duration: 3-6 months</p>
+                </div>
+            </div>
+            
+            <div class="project-description">
+                <h3>Detailed Description</h3>
+                <p id="project-description">
+                    This section will contain the comprehensive project description, methodology, results, and conclusions based on the specific project selected from the projects page.
+                </p>
+                <p>
+                    The project demonstrates advanced engineering principles and innovative solutions to complex problems. Detailed analysis, testing procedures, and validation methods are documented to ensure reproducibility and scientific rigor.
+                </p>
+            </div>
+            
+            <div class="project-links">
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // JS to handle dynamic content based on URL parameters
+        function getProjectDetails() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const projectId = urlParams.get('project');
+            
+            // Project data 
+            const projects = {
+                'tpms': {
+                    title: 'Response of Triply Periodic Minimal Surfaces (TPMS)- Schwarz Primitive Structure',
+                    category: 'Engineering Project',
+                    image: '../Images/SCHWARTZ.png',
+                    overview: 'Analysis of deformation and stress response of Schwarz Primitive TPMS structure under various loading conditions.',
+                    features: ['Quasi-static loading analysis', 'Impact loading scenarios', 'Finite element modeling', 'Stress distribution mapping'],
+                    tech: ['ANSYS', 'MATLAB', 'Python', 'CAD Modeling'],
+                    timeline: 'Duration: 4 months',
+                    description: 'This project focuses on the comprehensive analysis of Triply Periodic Minimal Surfaces (TPMS), specifically the Schwarz Primitive structure. The research involves detailed finite element analysis to understand the mechanical behavior under different loading conditions, including both quasi-static and dynamic impact scenarios.'
+                },
+                'las-vegas-sphere': {
+                    title: 'Finite Element Analysis (FEA) of Las Vegas Sphere Acoustics',
+                    category: 'Engineering Project',
+                    image: '../Images/P2.png',
+                    overview: 'Comprehensive acoustic analysis of the Las Vegas Sphere using FEA techniques.',
+                    features: ['Acoustic simulation', 'Speaker optimization', 'Sound pressure analysis', 'Frequency response mapping'],
+                    tech: ['COMSOL', 'Acoustic FEA', 'MATLAB', 'Audio Analysis'],
+                    timeline: 'Duration: 3 months',
+                    description: 'This project involves the finite element analysis of the Las Vegas Sphere to optimize its acoustic performance. Multiple speaker configurations were analyzed to achieve optimal sound distribution and audience experience.'
+                },
+                '3d-crab-model': {
+                    title: '3D Crab Model using FDM and LCD Additive Manufacturing',
+                    category: 'Engineering Project',
+                    image: '../Images/p3.png',
+                    overview: 'Manufacturing the 3D printed model of a crab by FDM AND LCD procedures, analysis and comparison of the results.',
+                    features: ['FDM 3D printing', 'LCD 3D printing', 'Comparative analysis', 'Additive manufacturing techniques'],
+                    tech: ['FDM Printer', 'LCD Printer', 'CAD Software', 'Material Analysis'],
+                    timeline: 'Duration: 3 months',
+                    description: 'This project focuses on manufacturing the 3D printed model of a crab using both FDM and LCD additive manufacturing procedures, with detailed analysis and comparison of the results.'
+                },
+                'language-classification': {
+                    title: 'Language Classification using Python Image Processing',
+                    category: 'Engineering Project',
+                    image: '../Images/p4.png',
+                    overview: 'Reliable Image Processing system utilizing decision tree methods for accuracy and designed CNN architecture for language classification.',
+                    features: ['Image processing', 'Decision tree methods', 'CNN architecture', 'Performance optimization'],
+                    tech: ['Python', 'OpenCV', 'TensorFlow', 'Machine Learning'],
+                    timeline: 'Duration: 4 months',
+                    description: 'This project involves developing a reliable Image Processing system utilizing decision tree methods for accuracy and designed CNN architecture for language classification to evaluate and optimize performance.'
+                },
+                'glassy-carbon': {
+                    title: 'MEMS Fabrication of 3D Glassy Carbon',
+                    category: 'Engineering Project',
+                    image: '../Images/P5.png',
+                    overview: 'MEMS fabrication processes and applications of 3D glassy carbon.',
+                    features: ['MEMS fabrication', '3D printing', 'Material characterization', 'Industrial applications'],
+                    tech: ['MEMS Technology', '3D Printing', 'Material Science', 'CAD Design'],
+                    timeline: 'Duration: 5 months',
+                    description: 'This project examines the MEMS fabrication processes and diverse industrial applications of 3D glassy carbon, focusing on material characterization and real-world implementations.'
+                }
+            };
+            
+            const project = projects[projectId] || projects['tpms'];
+            
+            // Update content
+            document.getElementById('project-title').textContent = project.title;
+            document.getElementById('project-category').textContent = project.category;
+            document.getElementById('project-image').src = project.image;
+            document.getElementById('project-image').alt = project.title;
+            document.getElementById('project-overview').textContent = project.overview;
+            document.getElementById('project-timeline').textContent = project.timeline;
+            document.getElementById('project-description').innerHTML = project.description;
+            
+            // Update features
+            const featuresList = document.getElementById('project-features');
+            featuresList.innerHTML = '';
+            project.features.forEach(feature => {
+                const li = document.createElement('li');
+                li.textContent = feature;
+                featuresList.appendChild(li);
+            });
+            
+            // Update tech stack
+            const techStack = document.getElementById('project-tech');
+            techStack.innerHTML = '';
+            project.tech.forEach(tech => {
+                const span = document.createElement('span');
+                span.className = 'tech-tag';
+                span.textContent = tech;
+                techStack.appendChild(span);
+            });
+        }
+        
+        // Load project details when page loads
+        document.addEventListener('DOMContentLoaded', getProjectDetails);
+    </script>
+</body>
+</html>

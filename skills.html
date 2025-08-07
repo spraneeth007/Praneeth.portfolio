@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills & Technologies - Praneeth Banoth</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .skills-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .skills-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .skills-header h1 {
+            font-size: 2.5rem;
+            color: #000;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .skills-header p {
+            font-size: 1.2rem;
+            color: #555;
+            font-weight: 500;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .skill-card {
+            background: rgba(255, 255, 255, 0.9);
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+
+        .skill-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+            border-color: rgba(0, 0, 0, 0.2);
+        }
+
+        .skill-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: #000;
+            transition: color 0.3s ease;
+        }
+
+        .skill-card:hover .skill-icon {
+            color: #333;
+        }
+
+        .skill-name {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #000;
+            margin-bottom: 10px;
+        }
+
+        .skill-description {
+            font-size: 0.9rem;
+            color: #666;
+            line-height: 1.4;
+        }
+
+        .skills-category {
+            margin-bottom: 50px;
+        }
+
+        .category-title {
+            font-size: 1.8rem;
+            color: #000;
+            margin-bottom: 30px;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        .back-button {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+
+        .back-button:hover {
+            background: rgba(0, 0, 0, 1);
+            transform: translateY(-2px);
+        }
+
+        @media (max-width: 768px) {
+            .skills-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .skills-header h1 {
+                font-size: 2rem;
+            }
+            
+            .skills-header p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="../index.html" class="back-button">
+        <i class="fas fa-arrow-left"></i> Back to Home
+    </a>
+
+    <div class="skills-container">
+        <div class="skills-header">
+            <h1>Mechanical Engineering Skills</h1>
+            <p>Advanced technical competencies in mechanical engineering and manufacturing</p>
+        </div>
+
+        <!-- Design & CAD Skills -->
+        <div class="skills-category">
+            <h2 class="category-title">Design & CAD Proficiency</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <div class="skill-name">SolidWorks</div>
+                    <div class="skill-description">Advanced 3D modeling, assembly design, and simulation capabilities</div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-drafting-compass"></i>
+                    </div>
+                    <div class="skill-name">AutoCAD</div>
+                    <div class="skill-description">Professional 2D drafting and technical drawing expertise</div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <div class="skill-name">CATIA V5</div>
+                    <div class="skill-description">Complex surface modeling and aerospace component design</div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-industry"></i>
+                    </div>
+                    <div class="skill-name">Creo Parametric</div>
+                    <div class="skill-description">Parametric design and top-down assembly methodologies</div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="skill-name">ANSYS Workbench</div>
+                    <div class="skill-description">FEA analysis, thermal simulation, and structural optimization</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Manufacturing & Production -->
+        <div class="skills-category">
+            <h2 class="category-title">Manufacturing & Production</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-print"></i>
+                    </div>
+                    <div class="skill-name">3D Printing</div>
+                    <div class="skill-description">FDM, SLA, and SLS additive manufacturing technologies</div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-hammer"></i>
+                    </div>
+                    <div class="skill-name">CNC Machining</div>
+                    <div class="skill-description">G-code programming and precision machining operations</div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-fire"></i>
+                    </div>
+                    <div class="skill-name">Welding & Fabrication</div>
+                    <div class="skill-description">MIG, TIG, and arc welding with structural fabrication</div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-microscope"></i>
+                    </div>
+                    <div class="skill-name">Quality Control</div>
+                    <div class="skill-description">Dimensional inspection and quality assurance protocols</div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-recycle"></i>
+                    </div>
+                    <div class="skill-name">Lean Manufacturing</div>
+                    <div class="skill-description">Six Sigma and continuous improvement methodologies</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Analysis & Simulation -->
+        <div class="skills-category">
+            <h2 class="category-title">Analysis & Simulation</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <div class="skill-name">MATLAB</div>
+                    <div class="skill-description">Numerical analysis and engineering computation</div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <div class="skill-name">CFD Analysis</div>
+                    <div class="skill-description">Computational fluid dynamics and heat transfer simulation</div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-wave-square"></i>
+                    </div>
+                    <div class="skill-name">Vibration Analysis</div>
+                    <div class="skill-description">Modal analysis and dynamic system characterization</div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-thermometer-half"></i>
+                    </div>
+                    <div class="skill-name">Thermal Analysis</div>
+                    <div class="skill-description">Heat transfer modeling and thermal management systems</div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <div class="skill-name">Structural Analysis</div>
+                    <div class="skill-description">Stress analysis and failure mode evaluation</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Programming & Automation -->
+        <div class="skills-category">
+            <h2 class="category-title">Programming & Automation</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <div class="skill-name">Python</div>
+                    <div class="skill-description">Data analysis, automation, and engineering scripts</div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="skill-name">LabVIEW</div>
+                    <div class="skill-description">Test automation and data acquisition systems</div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="skill-name">Arduino/C++</div>
+                    <div class="skill-description">Embedded systems and microcontroller programming</div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <div class="skill-name">SQL/Database</div>
+                    <div class="skill-description">Data management and engineering database systems</div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <div class="skill-name">Data Analysis</div>
+                    <div class="skill-description">Statistical analysis and engineering data visualization</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Project Management -->
+        <div class="skills-category">
+            <h2 class="category-title">Project Management</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <div class="skill-name">Project Planning</div>
+                    <div class="skill-description">Timeline management and resource allocation</div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="skill-name">Team Leadership</div>
+                    <div class="skill-description">Cross-functional team coordination and mentorship</div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <div class="skill-name">Technical Documentation</div>
+                    <div class="skill-description">Engineering reports and technical specifications</div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-presentation"></i>
+                    </div>
+                    <div class="skill-name">Technical Presentations</div>
+                    <div class="skill-description">Stakeholder communication and design reviews</div>
+                </div>
+
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <div class="skill-name">Research & Development</div>
+                    <div class="skill-description">Innovation and experimental design methodologies</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/praneeth-banoth" target="_blank" rel="noopener noreferrer" class="social-icon linkedin">
+                <i class="fab fa-linkedin"></i>
+                LinkedIn
+            </a>
+            <a href="mailto:saipraneeth.us@gmail.com" class="social-icon email">
+                <i class="fas fa-envelope"></i>
+                Email
+            </a>
+            <a href="https://github.com/praneethbanoth" target="_blank" rel="noopener noreferrer" class="social-icon github">
+                <i class="fab fa-github"></i>
+                GitHub
+            </a>
+        </div>
+        <p class="copyright">© Praneeth Banoth - Mechanical Engineer</p>
+    </footer>
+
+    <script>
+        // Add smooth scrolling and hover effects
+        document.querySelectorAll('.skill-card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-8px)';
+            });
+            
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0)';
+            });
+        });
+
+        // Add intersection observer for animation
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.skill-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>

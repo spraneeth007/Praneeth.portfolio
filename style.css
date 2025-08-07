@@ -1,0 +1,230 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+* body {
+    border: 8px solid #E0E0E0; 
+    padding: 25px;
+    margin: 20px;
+    background-color: #FAFAFA;
+    border-radius: 10px; 
+}
+
+body {
+    transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+nav ul li a, button {
+    transition: color 0.3s ease, background-color 0.3s ease, transform 0.3s ease;
+}
+
+
+body::after {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.8); 
+    z-index: -1;
+}
+  
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #000000;
+    background-color: #f9f9f9;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 100vh;
+    padding: 40px 60px;
+    background-image: url('vtors.avif'); /* My custom background */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    color: #000000;
+}
+
+nav, footer, main, nav ul li a {
+    color: #000000;
+    text-shadow: 2px 2px 4px rgba(255,255,255,0.95);
+    font-weight: 600;
+}
+
+nav ul li a:hover {
+    color: #000000;
+    text-shadow: 2px 2px 4px rgba(255,255,255,1);
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #000000;
+    text-shadow: 2px 2px 4px rgba(255,255,255,0.95);
+}
+
+.subtitle {
+    margin-bottom: 40px;
+    font-size: 1rem;
+    color: #000000;
+    font-weight: 600;
+    text-shadow: 1px 1px 2px rgba(255,255,255,0.95);
+}
+
+.bio {
+    max-width: 320px;
+    font-size: 1rem;
+    line-height: 1.6;
+    text-align: right;
+    color: #000000;
+    font-weight: 500;
+    text-shadow: 1px 1px 2px rgba(255,255,255,0.9);
+}
+
+
+.profile-container {
+    margin-bottom: 25px;
+    text-align: right;
+    margin-right: 20px;
+}
+
+.profile-image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1), 0 4px 8px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    backdrop-filter: blur(5px);
+}
+
+.profile-image:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15), 0 6px 12px rgba(0, 0, 0, 0.08);
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+
+@media (max-width: 768px) {
+    .profile-image {
+        width: 120px;
+        height: 120px;
+    }
+}
+
+@media (max-width: 480px) {
+    .profile-image {
+        width: 100px;
+        height: 100px;
+    }
+}
+
+.nav {
+    margin-bottom: 60px;
+}
+
+.logo {
+    font-size: 2rem;
+    font-weight: 400;
+}
+
+.subtitle {
+    margin-bottom: 40px;
+    font-size: 1rem;
+    color: #555;
+}
+
+.menu {
+    list-style: none;
+}
+
+.menu li {
+    margin-bottom: 12px;
+}
+
+.menu li a {
+    text-decoration: none;
+    color: #121212;
+    transition: opacity 0.3s;
+}
+
+.menu li a:hover {
+    opacity: 0.6;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+
+.bio {
+    max-width: 320px;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    text-align: right;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+    font-size: 0.8rem;
+}
+
+
+.social-links {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.social-icon {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 25px;
+    text-decoration: none;
+    color: #000000;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(5px);
+}
+
+.social-icon:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.social-icon svg {
+    width: 20px;
+    height: 20px;
+}
+
+.social-icon.linkedin:hover {
+    color: #0077B5;
+    border-color: #0077B5;
+}
+
+.social-icon.email:hover {
+    color: #D44638;
+    border-color: #D44638;
+}
+
+
+.beige-theme,
+.grey-theme,
+.light-theme {
+    background-color: inherit;
+    color: inherit;
+    border-color: inherit;
+}

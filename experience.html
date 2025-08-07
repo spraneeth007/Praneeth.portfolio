@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Experience - Praneeth Banoth</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            background-image: url('../vtors.avif');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;
+            color: #000000;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        body::after {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.8);
+            z-index: -1;
+        }
+
+        .experience-container {
+            position: relative;
+            z-index: 1;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .experience-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .experience-header h1 {
+            font-size: 2.5rem;
+            color: #000;
+            margin-bottom: 10px;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(255,255,255,0.95);
+        }
+
+        .experience-header p {
+            font-size: 1.2rem;
+            color: #555;
+            font-weight: 500;
+            text-shadow: 2px 2px 4px rgba(255,255,255,0.95);
+        }
+
+        .experience-category {
+            margin-bottom: 50px;
+        }
+
+        .category-title {
+            font-size: 1.8rem;
+            color: #000;
+            margin-bottom: 30px;
+            text-align: center;
+            font-weight: 600;
+            text-shadow: 2px 2px 4px rgba(255,255,255,0.95);
+        }
+
+        .experience-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .experience-card {
+            background: rgba(255, 255, 255, 0.9);
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            border-radius: 15px;
+            padding: 30px;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+
+        .experience-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+            border-color: rgba(0, 0, 0, 0.2);
+        }
+
+        .experience-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #000;
+            margin-bottom: 10px;
+            line-height: 1.3;
+        }
+
+        .experience-subtitle {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 8px;
+        }
+
+        .experience-date {
+            font-size: 0.9rem;
+            color: #666;
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+
+        .experience-description {
+            font-size: 0.95rem;
+            color: #444;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .experience-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .experience-list li {
+            font-size: 0.9rem;
+            color: #555;
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+            line-height: 1.5;
+        }
+
+        .experience-list li::before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            color: #000;
+            font-weight: bold;
+        }
+
+        .experience-list ul {
+            margin-top: 8px;
+            margin-left: 20px;
+        }
+
+        .experience-list ul li::before {
+            content: "•";
+            color: #666;
+        }
+
+        .back-button {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            z-index: 1000;
+            backdrop-filter: blur(5px);
+        }
+
+        .back-button:hover {
+            background: rgba(0, 0, 0, 1);
+            transform: translateY(-2px);
+        }
+
+        @media (max-width: 768px) {
+            .experience-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .experience-header h1 {
+                font-size: 2rem;
+            }
+            
+            .experience-header p {
+                font-size: 1rem;
+            }
+            
+            .experience-container {
+                padding: 20px 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a href="../index.html" class="back-button">
+        <i class="fas fa-arrow-left"></i> Back to Home
+    </a>
+
+    <div class="experience-container">
+        <div class="experience-header">
+            <h1>My Experience</h1>
+            <p>Academic & Industry Background</p>
+        </div>
+
+        <!-- Education Section -->
+        <div class="experience-category">
+            <h2 class="category-title">📚 Education</h2>
+            <div class="experience-grid">
+                <div class="experience-card">
+                    <div class="experience-title">San Diego State University, CA</div>
+                    <div class="experience-subtitle">Master of Science in Mechanical Engineering</div>
+                    <div class="experience-date">May 2025 (Expected)</div>
+                    <div class="experience-description">
+                        Graduate Research Assistant focusing on leak detection using ML and sensors, achieving 90% crack detection accuracy.
+                    </div>
+                    <ul class="experience-list">
+                        <li>Teaching Assistant for SolidWorks: 3D modeling, simulation, and design guidance</li>
+                        <li>Teaching Assistant for Mechanical & Thermal Systems Lab: Guided advanced experiments including laser vibrometry and thermodynamic cycles</li>
+                    </ul>
+                </div>
+
+                <div class="experience-card">
+                    <div class="experience-title">Jawaharlal Nehru Technological University, Hyderabad</div>
+                    <div class="experience-subtitle">Bachelor of Technology in Mechanical Engineering</div>
+                    <div class="experience-date">Aug 2019 – May 2023</div>
+                    <div class="experience-description">
+                        Developed innovative mechanical engineering projects with practical applications.
+                    </div>
+                    <ul class="experience-list">
+                        <li>Developed Mono Wheel Bike using gyroscope and accelerometer</li>
+                        <li>Implemented Reverse Braking System reducing braking time by 20%</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Professional Experience Section -->
+        <div class="experience-category">
+            <h2 class="category-title">💼 Professional Experience</h2>
+            <div class="experience-grid">
+                <div class="experience-card">
+                    <div class="experience-title">Adapt Motors Pvt Ltd, Hyderabad</div>
+                    <div class="experience-subtitle">Design Engineer – Application Engineer Intern</div>
+                    <div class="experience-date">Jan 2021 – Jun 2023</div>
+                    <div class="experience-description">
+                        Led design engineering initiatives for commercial vehicle wheel systems with focus on innovation and efficiency.
+                    </div>
+                    <ul class="experience-list">
+                        <li>Designed 3D models for wheels using SolidWorks, CATIA, Unigraphics NX</li>
+                        <li>Conducted FMEA and validation tests, reducing failure rates by 15%</li>
+                        <li>Developed MATLAB tool for predicting wheel lifespan</li>
+                        <li>Applied Six Sigma to optimize design and reduce manufacturing time by 20%</li>
+                        <li>Key Achievements:
+                            <ul>
+                                <li>Single-piece steel wheels for commercial vehicles</li>
+                                <li>"Super Single" tractor wheel design</li>
+                                <li>Forged lug components and pressure relief valves for wheels</li>
+                                <li>15% reduction in production defects through prototype testing</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/praneeth-banoth" target="_blank" rel="noopener noreferrer" class="social-icon linkedin">
+                <i class="fab fa-linkedin"></i>
+                LinkedIn
+            </a>
+            <a href="mailto:saipraneeth.us@gmail.com" class="social-icon email">
+                <i class="fas fa-envelope"></i>
+                Email
+            </a>
+            <a href="https://github.com/praneethbanoth" target="_blank" rel="noopener noreferrer" class="social-icon github">
+                <i class="fab fa-github"></i>
+                GitHub
+            </a>
+        </div>
+        <p class="copyright">© Praneeth Banoth - Mechanical Engineer</p>
+    </footer>
+
+    <script>
+        document.querySelectorAll('.experience-card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-8px)';
+            });
+            
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(-5px)';
+            });
+        });
+
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.experience-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>
